@@ -1,1 +1,1 @@
-Welcome to the xpdf wiki!
+This version is forked off version xpdf-4.0.2 from https://www.xpdfreader.com/download.html. The changes are primarily to optimize the code for performance.
